@@ -159,7 +159,7 @@ ignore_dirs_enable=true
 ignore_dirs=
 
 [Panelize]
-Finn SUID-og SGID-programmer=find . \\( \\( -perm -04000 -a -perm /011 \\) -o \\( -perm -02000 -a -perm /01 \\) \\) -print
-Finn avviste etter patching=find . -name \\*.rej -print
-Finn *.orig etter patching=find . -name \\*.orig -print
 Endrede git-filer=git ls-files --modified
+Finn *.orig etter patching=find . -name \\*.orig -print
+Finn avviste etter patching=find . -name \\*.rej -print
+Finn SUID-og SGID-programmer=find . \\( \\( -perm -04000 -a -perm /011 \\) -o \\( -perm -02000 -a -perm /01 \\) \\) -print

@@ -62,6 +62,8 @@ export VISUAL="nvim"
 bindkey -v
 export EDITOR="nvim"
 export BROWSER="vivaldi-stable"
+export MANPAGER="nvim +Man!"
+export PAGER="less"
 #Vulkan
 export ANV_DEBUG=video-decode,video-encode
 export BUKU_COLORS="jIegf"
